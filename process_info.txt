@@ -1,0 +1,4 @@
+u1          7242 99.9  0.0   8436  2040 pts/0    R    18:18   9:39 cat /dev/zero
+u1          7291  0.0  0.0   9152  2328 pts/2    S+   18:28   0:00 grep --color=auto 7242
+CMD                             PID  NI
+cat /dev/zero                  7242  11
